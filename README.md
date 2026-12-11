@@ -2,7 +2,7 @@
 
 ## Your Name
 
-Jay Kalyanbhai Savani
+Jay Savani
 
 ## Reflection
 
